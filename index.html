@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sarah ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#240046,#7209b7,#f72585);
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 55px 20px;
+  animation: appear 1s ease;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(25px)}
+  to {opacity:1;transform:translateY(0)}
+}
+
+h1 {
+  font-size: 35px;
+  color: #ffe0ec;
+  margin-bottom: 25px;
+  text-shadow: 0 0 15px pink;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #ffd6e7;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.9;
+  max-width: 520px;
+  margin: 12px auto;
+}
+
+.emoji {
+  font-size: 75px;
+  margin: 20px;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  50% {transform:translateY(-12px)}
+}
+
+.card {
+  background: rgba(255,255,255,.13);
+  border: 1px solid rgba(255,255,255,.35);
+  padding: 28px 22px;
+  border-radius: 25px;
+  max-width: 530px;
+  width: 100%;
+  box-shadow: 0 0 30px #ff7eb6;
+  margin: 20px auto;
+}
+
+button {
+  background: #ff4d8d;
+  border: none;
+  color: white;
+  font-size: 17px;
+  padding: 15px 30px;
+  border-radius: 40px;
+  margin-top: 25px;
+  cursor: pointer;
+  box-shadow: 0 0 15px pink;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  background: #ffb3d1;
+  width: 0%;
+  transition: .5s;
+  z-index: 10;
+}
+
+.balloon {
+  position: fixed;
+  bottom: -100px;
+  font-size: 40px;
+  animation: rise 9s linear infinite;
+  z-index: -1;
+}
+
+@keyframes rise {
+  to {transform:translateY(-120vh) rotate(25deg)}
+}
+
+.reason {
+  background: rgba(255,255,255,.15);
+  padding: 15px;
+  margin: 10px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+}
+
+.small {
+  font-size: 14px;
+  opacity: .8;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- PAGE 1 -->
+
+<section class="page active">
+  <div class="emoji">🎁</div>
+  <h1>Something Special For You</h1>
+  <p>
+    Hey Sarah! ❤️<br>
+    Today is not an ordinary day.
+    Someone deserves a little extra happiness today.
+  </p>
+  <p>So I made something special just for you.</p>
+  <button onclick="nextPage()">Open Your Surprise 💗</button>
+</section>
+
+<!-- PAGE 2 -->
+
+<section class="page">
+  <div class="emoji">🎉</div>
+  <h1>Happy Birthday Sarah!</h1>
+  <div class="card">
+    <p>
+      Happiest Birthday to you! 🎂
+      <br><br>
+      I hope this day brings you countless smiles,
+      beautiful memories and moments that make
+      your heart happy.
+      <br><br>
+      May your new year be filled with happiness,
+      success and everything you wish for.
+    </p>
+  </div>
+  <button onclick="nextPage()">Next Surprise 🌸</button>
+</section>
+
+<!-- PAGE 3 -->
+
+<section class="page">
+  <div class="emoji">💌</div>
+  <h1>My First Letter</h1>
+  <div class="card">
+    <h2>Dear Sarah ❤️</h2>
+    <p>
+      I don't know how to make this day more
+      special, but I wanted to do something
+      different for you.
+      <br><br>
+      You deserve beautiful things, genuine
+      happiness and people who always wish
+      the best for you.
+      <br><br>
+      Never stop being yourself.
+      Keep smiling and keep shining.
+      <br><br>
+      This little surprise is just a small
+      way of wishing you a wonderful birthday.
+    </p>
+  </div>
+  <button onclick="nextPage()">Read More 💗</button>
+</section>
+
+<!-- PAGE 4 -->
+
+<section class="page">
+  <div class="emoji">🎈</div>
+  <h1>A Little Celebration!</h1>
+  <p>
+    Let the balloons fly and happiness
+    fill your day!
+  </p>
+  <div class="emoji">🎈 💜 🎈 💗 🎈</div>
+  <p>Today is your day, enjoy every moment!</p>
+  <button onclick="nextPage()">Continue 🎀</button>
+</section>
+
+<!-- PAGE 5 -->
+
+<section class="page">
+  <div class="emoji">🌹</div>
+  <h1>Flowers For You</h1>
+  <div class="emoji">🌷 💐 🌸 🌹</div>
+  <div class="card">
+    <p>
+      Sending you a garden full of flowers
+      and a sky full of stars.
+      <br><br>
+      May your life always bloom with
+      happiness, kindness and beautiful moments.
+    </p>
+  </div>
+  <button onclick="nextPage()">Next Page ✨</button>
+</section>
+
+<!-- PAGE 6 -->
+
+<section class="page">
+  <div class="emoji">🎂</div>
+  <h1>Make A Wish!</h1>
+  <div style="font-size:45px">🕯️ 🕯️ 🕯️</div>
+  <div class="emoji">🎂</div>
+  <div class="card">
+    <p>
+      Close your eyes for a moment.
+      <br><br>
+      Think about everything you wish for.
+      <br><br>
+      And remember, you deserve all the
+      beautiful things life has to offer.
+      ❤️
+    </p>
+  </div>
+  <button onclick="nextPage()">My Wish Is Made! 🥳</button>
+</section>
+
+<!-- PAGE 7 -->
+
+<section class="page">
+  <div class="emoji">💗</div>
+  <h1>10 Little Birthday Wishes</h1>
+
+  <div class="reason">1. May you always smile. 😊</div>
+  <div class="reason">2. May your dreams come true. ✨</div>
+  <div class="reason">3. May you find happiness everywhere. 💗</div>
+  <div class="reason">4. May success follow you. 🌸</div>
+  <div class="reason">5. May you always stay confident. 👑</div>
+  <div class="reason">6. May every day bring something good. 🌷</div>
+  <div class="reason">7. May you make beautiful memories. 🎀</div>
+  <div class="reason">8. May you always feel appreciated. 💌</div>
+  <div class="reason">9. May your life be full of peace. 🦋</div>
+  <div class="reason">10. May this year be your best one yet. ❤️</div>
+
+  <button onclick="nextPage()">One More Letter 💌</button>
+</section>
+
+<!-- PAGE 8 -->
+
+<section class="page">
+  <div class="emoji">✉️</div>
+  <h1>One More Letter</h1>
+  <div class="card">
+    <h2>For You, Sarah</h2>
+    <p>
+      Sometimes simple words are enough
+      to make someone feel special.
+      <br><br>
+      I just want to wish you a life
+      full of laughter, peace and wonderful
+      opportunities.
+      <br><br>
+      No matter what this new year brings,
+      I hope you always find reasons to smile.
+      <br><br>
+      Enjoy your special day to the fullest.
+      You deserve a beautiful celebration!
+      ❤️
+    </p>
+  </div>
+  <button onclick="nextPage()">Final Surprise 🎁</button>
+</section>
+
+<!-- PAGE 9 -->
+
+<section class="page">
+  <div class="emoji">🎁</div>
+  <h1>And Finally...</h1>
+  <div class="card">
+    <div class="emoji">🎂</div>
+    <h2>HAPPY BIRTHDAY SARAH! ❤️</h2>
+    <p>
+      May your days be brighter,
+      your smile be bigger,
+      and your happiness never end.
+      <br><br>
+      Keep shining, keep smiling
+      and always be amazing!
+      <br><br>
+      Lots of birthday wishes! 🌹
+    </p>
+  </div>
+  <h2>Made With Love ❤️</h2>
+  <button onclick="restart()">Watch Again ↻</button>
+</section>
+
+<script>
+let current = 0;
+const pages = document.querySelectorAll(".page");
+
+function nextPage() {
+  pages[current].classList.remove("active");
+  current++;
+  if(current >= pages.length) current = pages.length - 1;
+  pages[current].classList.add("active");
+  document.getElementById("progress").style.width =
+    ((current + 1) / pages.length * 100) + "%";
+  window.scrollTo(0,0);
+}
+
+function restart() {
+  pages[current].classList.remove("active");
+  current = 0;
+  pages[current].classList.add("active");
+  document.getElementById("progress").style.width = "0%";
+  window.scrollTo(0,0);
+}
+
+const emojis = ["🎈","💗","🎈","💜","🌸","🎈","✨"];
+
+emojis.forEach((e,i)=>{
+  let b = document.createElement("div");
+  b.className = "balloon";
+  b.innerText = e;
+  b.style.left = (i*14+3)+"%";
+  b.style.animationDelay = (i*1.2)+"s";
+  document.body.appendChild(b);
+});
+</script>
+
+</body>
+</html>
